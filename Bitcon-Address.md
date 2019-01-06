@@ -4,5 +4,5 @@
 
 ```
 import com.github.gekomad.regexcollection.BitcoinAdd
-assert(isValid[BitcoinAdd]("3Nxwenay9Z8Lc9JBiywExpnEFiLp6Afp8v") == true)
+assert(validate[BitcoinAdd]("3Nxwenay9Z8Lc9JBiywExpnEFiLp6Afp8v") == Some("3Nxwenay9Z8Lc9JBiywExpnEFiLp6Afp8v"))
 ```
