@@ -9,7 +9,7 @@
 
 ```
 import com.github.gekomad.regexcollection.URL
-assert(validate[URL]("http://www.aaa.com") == true)
+assert(validate[URL]("http://www.aaa.com") == Some("http://www.aaa.com"))
 ```
 
 | Type name  |   example        |  
