@@ -1,4 +1,4 @@
-| Type Name   |   example|
+| Type name   |   example|
 |----------|:-------------|
 | Email   | abc@def.com|
 | EmailSimple   | a@b.c|
