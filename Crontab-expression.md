@@ -1,7 +1,6 @@
 | Type name  |   example        |  
 |----------|:-------------|  
-| Cron       ||
-|  |5 4 * * *| 
+| Cron       |5 4 * * *| 
 
 ```
 import com.github.gekomad.regexcollection.Cron
