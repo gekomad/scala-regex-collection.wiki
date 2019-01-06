@@ -1,13 +1,19 @@
 | Type name   |   example|
 |----------|:-------------|
 | Email   | abc@def.com|
-| EmailSimple   | a@b.c|
 
 ``` 
-assert(regexp[Email] == """^[a-zA-Z0-9\.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$""")
+import com.github.gekomad.regexcollection.Email
 assert(isValid[Email]("sdsdsd@sdf.com") == true)
 assert(isValid[Email]("   sdsdsd@sdf.com") == false)
 assert(isValid[Email]("abc,a@%.d") == false)
+``` 
+| Type name   |   example|
+|----------|:-------------|
+| EmailSimple   | a@b.c|
+
+```
+import com.github.gekomad.regexcollection.EmailSimple
 assert(isValid[EmailSimple]("abc,a@%.d") == true)
 ``` 
 
