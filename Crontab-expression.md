@@ -4,5 +4,5 @@
 
 ```
 import com.github.gekomad.regexcollection.Cron
-assert(isValid[Cron]("5 4 * * *") == true)
+assert(validate[Cron]("5 4 * * *") == Some("5 4 * * *"))
 ```
