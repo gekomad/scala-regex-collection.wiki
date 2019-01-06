@@ -4,5 +4,5 @@
 
 ```
 import com.github.gekomad.regexcollection.ItalianPiva
-assert(validate[ItalianPiva]("13297040362") == true)
+assert(validate[ItalianPiva]("13297040362") == Some("13297040362"))
 ```
