@@ -1,4 +1,4 @@
-| Type   |   example        |  
+| Type name |   example        |  
 |----------|:-------------|  
 | IP       |10.164.108.1|
 
