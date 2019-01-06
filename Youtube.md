@@ -15,5 +15,5 @@
 
 ```
 import com.github.gekomad.regexcollection.Youtube
-assert(isValid[Youtube]("HTTPS://www.youtube.com/watch?v=9bZkp7q19f0") == true)
+assert(validate[Youtube]("HTTPS://www.youtube.com/watch?v=9bZkp7q19f0") == Some("HTTPS://www.youtube.com/watch?v=9bZkp7q19f0"))
 ```
