@@ -6,7 +6,7 @@
 
 ```
 import com.github.gekomad.regexcollection.HEX
-assert(isValid[HEX]("#FAFAFA") == true)
+assert(isValid[HEX]("#FAFAFA") == Some("#FAFAFA"))
 ```
 
 | Type name  |   example        |  
@@ -16,7 +16,7 @@ assert(isValid[HEX]("#FAFAFA") == true)
 
 ```
 import com.github.gekomad.regexcollection.HEX1
-assert(isValid[HEX1]("#FAFAFA") == true)
+assert(isValid[HEX1]("#FAFAFA") == Some("#FAFAFA"))
 ```
 
 
@@ -28,7 +28,7 @@ assert(isValid[HEX1]("#FAFAFA") == true)
 
 ```
 import com.github.gekomad.regexcollection.HEX2
-assert(isValid[HEX2]("#FAFAFA") == true)
+assert(isValid[HEX2]("#FAFAFA") == Some("#FAFAFA"))
 ```
 
 | Type name  |   example        |  
@@ -38,5 +38,5 @@ assert(isValid[HEX2]("#FAFAFA") == true)
 
 ```
 import com.github.gekomad.regexcollection.HEX3
-assert(isValid[HEX3]("0xFAFAFA") == true)
+assert(isValid[HEX3]("0xFAFAFA") == Some("0xFAFAFA"))
 ```
