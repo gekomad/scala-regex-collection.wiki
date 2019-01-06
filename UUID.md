@@ -1,4 +1,4 @@
-| Type   |   example        |  
+| Type name   |   example        |  
 |----------|:-------------|  
 | UUID       |14b7d3de-0fba-4646-8b73-eea58e0ff|
 
