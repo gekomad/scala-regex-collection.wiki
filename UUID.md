@@ -4,6 +4,6 @@
 
 ```
 import com.github.gekomad.regexcollection.UUID
-assert(isValid[UUID]("f450f8C0-dc59-4e06-8797-b94ce235d5e5") == true)
-assert(isValid[UUID]("f450f8C0-dc59-4e06-8797-b94ce235d5e5") == true)
+assert(validate[UUID]("f450f8C0-dc59-4e06-8797-b94ce235d5e5") == Some("f450f8C0-dc59-4e06-8797-b94ce235d5e5"))
+assert(validate[UUID]("f450f8C0-dc59-4e06-8797-b94ce235d5e5") == Some("f450f8C0-dc59-4e06-8797-b94ce235d5e5"))
 ```
