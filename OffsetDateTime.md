@@ -4,5 +4,5 @@
 
 ```
 import java.time.OffsetDateTime
-assert(isValid[OffsetDateTime]("2011-12-03T10:15:30+01:00") == true)
+assert(validate[OffsetDateTime]("2011-12-03T10:15:30+01:00") == Some("2011-12-03T10:15:30+01:00"))
 ```
