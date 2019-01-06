@@ -4,9 +4,9 @@
 
 ``` 
 import com.github.gekomad.regexcollection.Email
-assert(isValid[Email]("sdsdsd@sdf.com") == true)
-assert(isValid[Email]("   sdsdsd@sdf.com") == false)
-assert(isValid[Email]("abc,a@%.d") == false)
+assert(validate[Email]("sdsdsd@sdf.com") == Some("sdsdsd@sdf.com"))
+assert(validate[Email]("   sdsdsd@sdf.com") == None)
+assert(validate[Email]("abc,a@%.d") == None)
 ``` 
 | Type name   |   example|
 |----------|:-------------|
@@ -14,12 +14,12 @@ assert(isValid[Email]("abc,a@%.d") == false)
 
 ```
 import com.github.gekomad.regexcollection.EmailSimple
-assert(isValid[EmailSimple]("abc,a@%.d") == true)
+assert(validate[EmailSimple]("abc,a@%.d") == Some("abc,a@%.d"))
 ``` 
 
 using a custom pattern:
 ``` 
 import com.github.gekomad.regexcollection.Email
 implicit val validator = Validator[Email](""".+@.+\..+""")
-assert(isValid[Email]("abc,a@%.d") == true)
+assert(validate[Email]("abc,a@%.d") == Some("abc,a@%.d"))
 ``` 
