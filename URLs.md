@@ -76,3 +76,13 @@ assert(isValid[FTP1]("ftp://aaa.com") == true)
 import com.github.gekomad.regexcollection.FTP2
 assert(isValid[FTP2]("ftps://aaa.com") == true)
 ```
+
+| Type name  |   example        |  
+|----------|:-------------|  
+| Domain |no www no protocol|  
+||plus.google.com|  
+||google.com|  
+```
+import com.github.gekomad.regexcollection.Domain
+assert(isValid[Domain]("google.com") == true)
+```
