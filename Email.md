@@ -13,7 +13,7 @@ assert(isValid[EmailSimple]("abc,a@%.d") == true)
 
 using a custom pattern:
 ``` 
-import com.github.gekomad.regexlibrary.Email
+import com.github.gekomad.regexcollection.Email
 implicit val validator = Validator[Email](""".+@.+\..+""")
 assert(isValid[Email]("abc,a@%.d") == true)
 ``` 
