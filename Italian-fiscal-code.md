@@ -4,5 +4,5 @@
 
 ```
 import com.github.gekomad.regexcollection.ItalianFiscalCode
-assert(validate[ItalianFiscalCode]("BDAPPP14A01A001R") == true)
+assert(validate[ItalianFiscalCode]("BDAPPP14A01A001R") == Some("BDAPPP14A01A001R"))
 ```
