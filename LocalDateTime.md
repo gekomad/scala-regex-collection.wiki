@@ -1,10 +1,7 @@
 | Type name  |   example        |  
 |----------|:-------------|  
-| LocalDateTime       ||
-|  |http://www.aaa.com|  
-|  |ftp://www.aaa.com|  
-|  |xyz://aaa.com|  
-|  |a://b| 
+| LocalDateTime       |2000-12-31T11:21:19|
+
 
 ```
 import java.time.LocalDateTime    
