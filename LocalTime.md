@@ -4,5 +4,5 @@
 
 ```
 import java.time.LocalTime
-assert(isValid[LocalTime]("11:21:19") == true)
+assert(validate[LocalTime]("11:21:19") == Some("11:21:19") )
 ```
