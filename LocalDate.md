@@ -4,5 +4,5 @@
 
 ```
 import java.time.LocalDate
-assert(isValid[LocalDate]("2000-12-31") == true)
+assert(validate[LocalDate]("2000-12-31") == Some("2000-12-31"))
 ```
