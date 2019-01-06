@@ -8,5 +8,5 @@
 
 ```
 import com.github.gekomad.regexcollection.USphoneNumber
-assert(isValid[USphoneNumber]("555-555-5555") == true)
+assert(validate[USphoneNumber]("555-555-5555") == Some("555-555-5555"))
 ```
