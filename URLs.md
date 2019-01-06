@@ -9,7 +9,7 @@
 
 ```
 import com.github.gekomad.regexcollection.URL
-assert(isValid[URL]("http://www.aaa.com") == true)
+assert(validate[URL]("http://www.aaa.com") == true)
 ```
 
 | Type name  |   example        |  
@@ -21,7 +21,7 @@ assert(isValid[URL]("http://www.aaa.com") == true)
 |  |HTTP://www.example.com/wpstyle/?p=364| 
 ```
 import com.github.gekomad.regexcollection.URL1
-assert(isValid[URL1]("http://www.aaa.com") == true)
+assert(validate[URL1]("http://www.aaa.com") == Some("http://www.aaa.com"))
 ```
 
 | Type name  |   example        |  
@@ -31,7 +31,7 @@ assert(isValid[URL1]("http://www.aaa.com") == true)
 |  |HTTP://www.example.com/wpstyle/?p=364|  
 ```
 import com.github.gekomad.regexcollection.URL2
-assert(isValid[URL2]("http://www.aaa.com") == true)
+assert(validate[URL2]("http://www.aaa.com") == Some("http://www.aaa.com"))
 ```
 
 | Type name  |   example        |  
@@ -41,7 +41,7 @@ assert(isValid[URL2]("http://www.aaa.com") == true)
 |  |https://www.google.com:8080/url?|  
 ```
 import com.github.gekomad.regexcollection.URL3
-assert(isValid[URL3]("https://www.aaa.com") == true)
+assert(validate[URL3]("https://www.aaa.com") == Some("https://www.aaa.com"))
 ```
 
 | Type name  |   example        |  
@@ -53,7 +53,7 @@ assert(isValid[URL3]("https://www.aaa.com") == true)
 |  |ftps://google.com:8080/url?|  
 ```
 import com.github.gekomad.regexcollection.FTP
-assert(isValid[FTP]("ftp://aaa.com") == true)
+assert(validate[FTP]("ftp://aaa.com") == Some("ftp://aaa.com"))
 ```
 
 
@@ -64,7 +64,7 @@ assert(isValid[FTP]("ftp://aaa.com") == true)
 |  |FTP://aaa.com|  
 ```
 import com.github.gekomad.regexcollection.FTP1
-assert(isValid[FTP1]("ftp://aaa.com") == true)
+assert(validate[FTP1]("ftp://aaa.com") == Some("ftp://aaa.com"))
 ```
 
 | Type name  |   example        |  
@@ -74,7 +74,7 @@ assert(isValid[FTP1]("ftp://aaa.com") == true)
 |  |FTPS://aaa.com|  
 ```
 import com.github.gekomad.regexcollection.FTP2
-assert(isValid[FTP2]("ftps://aaa.com") == true)
+assert(validate[FTP2]("ftps://aaa.com") == Some("ftps://aaa.com"))
 ```
 
 | Type name  |   example        |  
@@ -84,5 +84,5 @@ assert(isValid[FTP2]("ftps://aaa.com") == true)
 ||google.com|  
 ```
 import com.github.gekomad.regexcollection.Domain
-assert(isValid[Domain]("google.com") == true)
+assert(validate[Domain]("google.com") == Some("google.com"))
 ```
