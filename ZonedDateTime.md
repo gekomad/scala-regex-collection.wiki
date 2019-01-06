@@ -5,5 +5,6 @@
 ||2016-12-02T11:15:30-05:00|
 
 ```
- assert(isValid[SHA256]("2016-12-02T11:15:30-05:00[US/Central]") == true)
+import com.github.gekomad.regexcollection.ZonedDateTime
+assert(isValid[ZonedDateTime]("2016-12-02T11:15:30-05:00[US/Central]") == true)
 ```
