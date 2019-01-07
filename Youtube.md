@@ -14,6 +14,7 @@
 ||youtube.com/results?search_query=search+query4|
 
 ```
+import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.Youtube
 assert(validate[Youtube]("HTTPS://www.youtube.com/watch?v=9bZkp7q19f0") == Some("HTTPS://www.youtube.com/watch?v=9bZkp7q19f0"))
 ```
