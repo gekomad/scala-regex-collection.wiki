@@ -8,6 +8,8 @@
 |  |19:30|
 
 ```
+import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.Time24
-assert(validate[Time24]("23:50:00") == Some("23:50:00")
+
+assert(validate[Time24]("23:50:00") == Some("23:50:00"))
 ```
