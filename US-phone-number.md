@@ -7,6 +7,8 @@
 |  |(416)555-3456| 
 
 ```
+import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.USphoneNumber
+
 assert(validate[USphoneNumber]("555-555-5555") == Some("555-555-5555"))
 ```
