@@ -19,6 +19,7 @@ assert(validate[Percentage]("""99%""") == Some("""99%"""))
 ```
 ```
 import com.github.gekomad.regexcollection.Percentage                                   
-import com.github.gekomad.regexcollection.Validate.findAll                             
+import com.github.gekomad.regexcollection.Validate.findAll
+                       
 assert(findAll[Percentage]("""dd 10%  dg 55% """) == List("10%", "55%"))               
 ```
