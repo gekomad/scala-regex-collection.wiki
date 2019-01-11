@@ -1,6 +1,6 @@
 | Type name  |   example        |  
 |----------|:-------------|  
-| Facebook       |http://www.facebook.com/thesimpsons| 
+| Facebook       |https://www.facebook.com/pages/| 
 
 ```
 import com.github.gekomad.regexcollection.Facebook                                                                                                                           
