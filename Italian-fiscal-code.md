@@ -1,6 +1,6 @@
 | Type name  |   example        |  
 |----------|:-------------|  
-| italianFiscalCode       |BDAPPP14A01A001R|
+| ItalianFiscalCode       |BDAPPP14A01A001R|
 
 ```
 import com.github.gekomad.regexcollection.Validate.validate
