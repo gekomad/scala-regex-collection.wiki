@@ -1,6 +1,6 @@
 | Type name  |   example        |  
 |----------|:-------------|  
-| Twitter       |https://twitter.com/rtpharry| 
+| Twitter       |https://twitter.com/rtpharry/| 
 
 ```
 import com.github.gekomad.regexcollection.Twitter                                                             
