@@ -1,6 +1,6 @@
 | Type name  |   example        |  
 |----------|:-------------|  
-| DMY2|12-31-1902| 
+| DMY2|1-12-1902| 
 
 ```
 import com.github.gekomad.regexcollection.DMY2
