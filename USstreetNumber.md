@@ -1,6 +1,6 @@
 | Type name  |   example        |  
 |----------|:-------------|  
-| USstreetNumber       |po box 432| 
+| USstreetNumber       |P.O. Box 432| 
 
 ```
 import com.github.gekomad.regexcollection.USstreetNumber                         
