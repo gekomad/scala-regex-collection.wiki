@@ -1,6 +1,6 @@
 | Type name   |   example|
 |----------|:-------------|
-| EmailSimple   | a@%.d|
+| EmailSimple   | $@$.$|
 
 ```
 import com.github.gekomad.regexcollection.Validate.validate
