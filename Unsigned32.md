@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Unsigned32       |133| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Unsigned32
 import com.github.gekomad.regexcollection.Validate.validate
 
