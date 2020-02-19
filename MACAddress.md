@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | MACAddress       |fE:dC:bA:98:76:54| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.MACAddress                                                
 import com.github.gekomad.regexcollection.Validate.validate                                         
                                                                                                     
