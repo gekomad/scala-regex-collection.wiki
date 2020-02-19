@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Celsius       |-2.2 °C| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Celsius                         
 import com.github.gekomad.regexcollection.Validate.validate               
                                                                           
