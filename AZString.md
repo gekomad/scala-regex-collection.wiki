@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | AZString       |abc| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.AZString              
 import com.github.gekomad.regexcollection.Validate.validate     
                                                                 
