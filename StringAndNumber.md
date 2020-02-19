@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | StringAndNumber       |a1| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.StringAndNumber                        
 import com.github.gekomad.regexcollection.Validate.validate                      
                                                                                  
