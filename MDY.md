@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | MDY       |1/12/1902| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.MDY
 import com.github.gekomad.regexcollection.Validate.validate
 
