@@ -3,7 +3,7 @@
 |----------|:-------------|  
 | USstreets       |C/O John Paul, POBox 456, Motown, CA 96090| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.USstreets                                                                                            
 import com.github.gekomad.regexcollection.Validate.validate                                                                                    
                                                                                                                                                
