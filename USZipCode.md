@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | USZipCode       |43802| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.USZipCode                     
 import com.github.gekomad.regexcollection.Validate.validate           
 assert(validate[USZipCode]("""443073""") == None)                       
