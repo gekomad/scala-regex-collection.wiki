@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Coordinate2       |12:12:12.223546"N| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Coordinate2
 import com.github.gekomad.regexcollection.Validate.validate
 assert(validate[Coordinate2]("""12.2225""") == None)
