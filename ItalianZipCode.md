@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | ItalianZipCode       |23887| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.ItalianZipCode                    
 import com.github.gekomad.regexcollection.Validate.validate             
 assert(validate[ItalianZipCode]("""1234""") == None)                        
