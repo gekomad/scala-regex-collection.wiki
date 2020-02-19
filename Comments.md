@@ -3,7 +3,7 @@
 | Comments       |/* *foo**/ bar| 
 | Comments       |// foo | 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Comments
 import com.github.gekomad.regexcollection.Validate._
 
