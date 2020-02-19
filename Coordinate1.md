@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Coordinate1       |45°23'36.0" N 10°33'48.0" E| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Coordinate1                                                            
 import com.github.gekomad.regexcollection.Validate.validate    
                                                 
