@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | USstreetNumber       |P.O. Box 432| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.USstreetNumber                         
 import com.github.gekomad.regexcollection.Validate.validate                      
                                                                                  
