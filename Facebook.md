@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Facebook       |https://www.facebook.com/pages/| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Facebook                                                                                                                           
 import com.github.gekomad.regexcollection.Validate.validate                                                                                                                  
                                                                                                                                                                              
