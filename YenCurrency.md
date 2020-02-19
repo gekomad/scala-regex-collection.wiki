@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | YenCurrency       |¥1.00| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.YenCurrency
 import com.github.gekomad.regexcollection.Validate.validate
 
