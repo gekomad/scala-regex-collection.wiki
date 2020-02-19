@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | SingleChar       |A| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.SingleChar                           
 import com.github.gekomad.regexcollection.Validate.validate                    
                                                                                
