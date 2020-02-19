@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Time       |8am| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Time                     
 import com.github.gekomad.regexcollection.Validate.validate        
                                                                    
