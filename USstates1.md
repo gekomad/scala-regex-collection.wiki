@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | USstates1       |Connecticut| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.USstates1                             
 import com.github.gekomad.regexcollection.Validate.validate                     
                                                                                 
