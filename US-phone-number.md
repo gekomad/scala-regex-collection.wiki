@@ -6,7 +6,7 @@
 |  |4035555678|  
 |  |(416)555-3456| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.USphoneNumber
 
