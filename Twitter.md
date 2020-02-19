@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Twitter       |https://twitter.com/rtpharry/| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Twitter                                                             
 import com.github.gekomad.regexcollection.Validate.validate                                                   
                                                                                                               
