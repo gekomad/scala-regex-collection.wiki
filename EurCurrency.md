@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | EurCurrency       |133,89 €| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.EurCurrency
 import com.github.gekomad.regexcollection.Validate.validate
 
