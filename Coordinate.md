@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Coordinate       |N90.00.00 E180.00.00| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Coordinate
 import com.github.gekomad.regexcollection.Validate.validate
 
