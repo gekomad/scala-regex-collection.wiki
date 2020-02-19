@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | ItalianMobilePhone       |3381234561| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.ItalianMobilePhone                                    
 import com.github.gekomad.regexcollection.Validate.validate                                     
 assert(validate[ItalianMobilePhone]("""+39 3401234567""") == None)                              
