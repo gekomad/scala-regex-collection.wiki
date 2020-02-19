@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Visa       |4111111111111| 
 
-```
+```scala
 import com.github.gekomad.regexcollection._
 import com.github.gekomad.regexcollection.Validate.validate
 
