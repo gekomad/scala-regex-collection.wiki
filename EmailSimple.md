@@ -2,7 +2,7 @@
 |----------|:-------------|
 | EmailSimple   | $@$.$|
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.EmailSimple
 
