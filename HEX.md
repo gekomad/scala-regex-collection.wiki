@@ -4,7 +4,7 @@
 |  |#F0F0F0|  
 |  |F0F0F0| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.HEX
 
@@ -16,7 +16,7 @@ assert(validate[HEX]("#FAFAFA") == Some("#FAFAFA"))
 | HEX1       |hex code with #|
 |  |#F0F0F0|    
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.HEX1
 
@@ -30,7 +30,7 @@ assert(validate[HEX1]("#FAFAFA") == Some("#FAFAFA"))
 |  |#F0F0F0|  
 |  |0xF0F0F0|  
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.HEX2
 
@@ -42,7 +42,7 @@ assert(validate[HEX2]("#FAFAFA") == Some("#FAFAFA"))
 | HEX3       |hex code with 0x|
 |  |0xF0F0F0|  
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.HEX3
 
