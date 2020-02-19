@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | ItalianPhone       |02 645566| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.ItalianPhone                            
 import com.github.gekomad.regexcollection.Validate.validate                       
                                                                                   
