@@ -3,13 +3,13 @@
 | LocalDateTime       |2000-12-31T11:21:19|
 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import java.time.LocalDateTime    
 assert(validate[LocalDateTime]("2000-12-31T11:21:19") == Some("2000-12-31T11:21:19"))
 ```
 Custom pattern
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import java.time.LocalDateTime
 import com.github.gekomad.regexcollection.Collection.Validator
