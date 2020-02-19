@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Percentage       |10%| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Percentage                                 
 import com.github.gekomad.regexcollection.Validate.validate   
                        
@@ -17,7 +17,7 @@ assert(validate[Percentage]("""100%""") == Some("""100%"""))
 assert(validate[Percentage]("""99%""") == Some("""99%"""))                                                         
 
 ```
-```
+```scala
 import com.github.gekomad.regexcollection.Percentage                                   
 import com.github.gekomad.regexcollection.Validate.findAll
                        
