@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | UUID       |14b7d3de-0fba-4646-8b73-eea58e0ff|
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validat
 import com.github.gekomad.regexcollection.UUID
 
