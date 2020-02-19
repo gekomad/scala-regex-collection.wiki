@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | GermanStreet       |Mühlenstr. 33| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.GermanStreet                                                      
 import com.github.gekomad.regexcollection.Validate.validate                                                 
                                                                                                             
