@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | LocalDate       |2000-12-31| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import java.time.LocalDate
 
