@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | ASCII       |テスト。| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.ASCII
 import com.github.gekomad.regexcollection.Validate.validate
 
@@ -13,7 +13,7 @@ assert(validate[ASCII]("　……あ。") == Some("　……あ。"))
 assert(validate[ASCII]("テスト。") == Some("テスト。"))
 ```
 
-```
+```scala
 import com.github.gekomad.regexcollection.NotAscii
 import com.github.gekomad.regexcollection.Validate.findAll
 
