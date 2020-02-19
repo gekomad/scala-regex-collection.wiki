@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Number1       |99.99| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Number1
 import com.github.gekomad.regexcollection.Validate.validate
 
