@@ -7,7 +7,7 @@
 |  |9:30|
 |  |19:30|
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate
 import com.github.gekomad.regexcollection.Time24
 
