@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Fahrenheit       |-2.2 °F| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Fahrenheit             
 import com.github.gekomad.regexcollection.Validate.validate      
                                                                  
