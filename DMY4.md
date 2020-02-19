@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | DMY4       |01-12-1902| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.DMY4
 import com.github.gekomad.regexcollection.Validate.validate
 
