@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | USstates       |FL| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.USstates                                    
 import com.github.gekomad.regexcollection.Validate.validate                           
                                                                                       
