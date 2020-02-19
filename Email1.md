@@ -2,7 +2,7 @@
 |----------|:-------------|
 | Email1   | abc@def.com|
 
-```
+```scala
 import com.github.gekomad.regexcollection.Validate.validate             
 import com.github.gekomad.regexcollection.Email1                        
                                                                         
