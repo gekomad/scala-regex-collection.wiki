@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | AsciiString       |a1%| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.AsciiString              
 import com.github.gekomad.regexcollection.Validate.validate        
                                                                    
