@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Scientific       |-2.384E-03| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Scientific                            
 import com.github.gekomad.regexcollection.Validate.validate                     
                                                                                 
