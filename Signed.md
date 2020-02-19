@@ -2,7 +2,7 @@
 |----------|:-------------|  
 | Signed       |-42| 
 
-```
+```scala
 import com.github.gekomad.regexcollection.Signed
 import com.github.gekomad.regexcollection.Validate.validate
 
